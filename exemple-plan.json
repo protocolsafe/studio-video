@@ -1,0 +1,27 @@
+{
+  "titre": "Lancement — film de 30 s",
+  "duree_cible": 30,
+  "format": {"largeur": 1920, "hauteur": 1080, "ips": 30},
+  "declinaisons": ["16:9", "9:16"],
+  "direction_artistique": "nuit bleue, lumière rasante ambre, grain fin, typographie serrée",
+  "son": {"voix_fournisseur": "voix-exemple", "musique": "pulsation lente qui monte jusqu'au logo"},
+  "scenes": [
+    {"id": "S1", "intention": "tension : le problème, sans un mot de produit", "plans": [
+      {"id": "S1P1", "duree": 4, "source": "genere", "fournisseur": "video-exemple", "camera": "travelling avant lent, focale 35 mm",
+       "prompt": "bureau de nuit, écrans saturés d'alertes rouges, lumière rasante ambre, grain argentique", "voix": "Chaque nuit, les alertes s'empilent."},
+      {"id": "S1P2", "duree": 3, "source": "genere", "fournisseur": "video-exemple", "camera": "gros plan, léger flou de mise au point",
+       "prompt": "main qui hésite au-dessus d'un clavier, reflet d'écran rouge", "voix": "Personne ne sait laquelle compte."}
+    ]},
+    {"id": "S2", "intention": "bascule : le produit met de l'ordre", "plans": [
+      {"id": "S2P1", "duree": 6, "source": "motion", "description": "les alertes se rangent d'elles-mêmes en trois colonnes, ressort doux",
+       "texte_ecran": "Trié. Expliqué. Réglé.", "voix": "Lui, il sait. Et il vous explique pourquoi."},
+      {"id": "S2P2", "duree": 7, "source": "capture", "description": "parcours réel dans l'interface : alerte, cause, correctif en un clic",
+       "voix": "De l'alerte au correctif, en un clic."}
+    ]},
+    {"id": "S3", "intention": "soulagement puis appel à l'action", "plans": [
+      {"id": "S3P1", "duree": 5, "source": "genere", "fournisseur": "video-exemple", "camera": "plan large, recul lent",
+       "prompt": "même bureau à l'aube, écrans calmes et bleus, la personne range ses affaires et sourit"},
+      {"id": "S3P2", "duree": 5, "source": "motion", "description": "logo, promesse, adresse du site", "texte_ecran": "Essayez-le cette semaine."}
+    ]}
+  ]
+}

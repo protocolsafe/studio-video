@@ -1,0 +1,11 @@
+{
+  "date": "",
+  "source": "à relever sur la page des prix de chaque fournisseur avant de dépenser : ces valeurs sont des exemples",
+  "devise": "USD",
+  "prises_par_plan": 3,
+  "fournisseurs": {
+    "video-exemple": {"par_seconde": 0.10},
+    "image-exemple": {"par_image": 0.04},
+    "voix-exemple": {"par_1000_caracteres": 0.30}
+  }
+}
